@@ -1,0 +1,166 @@
+﻿/*
+   New Perspectives on HTML5 and CSS3, 7th Edition
+   Tutorial 2
+   Case Problem 4
+
+   The Great Lakescape Lodge Styles
+   Filename: lake_styles.css
+*/
+
+/* Base / Layout overrides (loaded after lake_layout.css to take effect) */
+body {
+    /* pale green page background like the screenshot */
+    background-color: #dfe6b9;
+    color: #333;
+}
+
+/* Header banner (use full-width banner image) */
+header > img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0;
+}
+
+/* Navigation bar under banner */
+header > nav {
+    background-color: #7a3b6a; /* purple ribbon */
+}
+header > nav a {
+    color: #f3eaf0;
+    text-decoration: none;
+    padding: 12px 10px;
+    display: block;
+    font-weight: 600;
+}
+header > nav a:hover {
+    background-color: rgba(0,0,0,0.15);
+}
+
+/* Main content area: left column should have dark background with white text */
+section#leftcol {
+    background-color: #111;
+    color: #fff;
+    padding: 18px 22px;
+}
+
+/* Welcome heading in script font, white, large */
+section#leftcol > h1 {
+    font-family: 'Brush Script MT', 'Lucida Handwriting', cursive;
+    font-size: 50px;
+    color: #fff;
+    margin: 0 0 12px 0;
+    font-weight: normal;
+   
+}
+
+/* Main photo style */
+section#leftcol > img {
+    width: 100%;
+    max-height: 320px;
+    object-fit: cover;
+    border: 6px solid rgba(255,255,255,0.06); /* subtle white border */
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+    display: block;
+    margin: 12px 0 18px 0;
+}
+
+/* Aside thumbnails: keep them as cards with soft shadows */
+section#leftcol aside {
+    padding: 14px;
+    border-radius: 6px;
+    color: #fff;
+}
+section#leftcol aside>h1{
+    text-align: center;   
+}
+/* first aside (Notes) - pink */
+section#leftcol aside:nth-of-type(1) {
+    background-color: #da9fa0;
+    font-size: 15px; 
+    
+}
+section#leftcol aside:nth-of-type(1) ul {
+    margin: 0;
+    padding-left: 1em;
+    padding-right: 1em;
+}
+
+/* second aside (Upcoming Events) - muted gold */
+section#leftcol aside:nth-of-type(2) {
+    background-color: #cfc68b;
+    color: #ffffff;
+    font-size: 15px;
+}
+
+/* Right column: purple sidebar */
+section#rightcol {
+    background-color: #5c0a5c;
+    color: #f6e9f2;
+    padding: 22px 18px;
+}
+
+section#rightcol h2 {
+    font-family: 'Brush Script MT', cursive;
+    font-size: 26px;
+    color: #fbe7f7;
+    margin: 10px 0 10px 0;
+    text-align: center;
+}
+
+section#rightcol ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 2px 0;
+    
+}
+section#rightcol ul li a {
+    color: #f3dff2;
+    text-decoration: none;
+    font-size: 13px;
+    margin-left: 18px;
+}
+
+/* Right column testimonial blockquote styling (light italic text) */
+
+section#rightcol blockquote {
+    color: #e78df7;
+    font-style: italic;
+    font-size: 16px;
+    list-style: none;
+    padding: 12px;
+    margin: 50px 0 10px 0;
+}
+
+/* Footer bar */
+footer {
+    background-color: #3d3b3b;
+    color: #f0f0f0;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 12px;
+}
+
+/* Small tweaks for links inside leftcol (notes/events) */
+section#leftcol a {
+    color: #ffffff;
+    text-decoration: underline;
+}
+section#leftcol a:hover { color: #ffdca3; }
+
+/* Ensure lists inside colored asides look tidy */
+section#leftcol aside ul {
+    list-style-position: inside;
+}
+
+/* Responsive: stack columns and remove heavy padding on narrow screens */
+@media screen and (max-width: 800px) {
+    section#leftcol {
+        padding: 14px;
+    }
+    section#rightcol {
+        padding: 14px;
+    }
+    section#leftcol > h1 { font-size: 42px; }
+}
